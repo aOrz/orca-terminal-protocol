@@ -1,0 +1,54 @@
+{
+  "manifestVersion": 2,
+  "id": "terminal-protocol",
+  "name": "Terminal Protocol",
+  "version": "1.0.0",
+  "description": "Original bilingual cyber-terminal card-crawling roguelite for the Orca sidebar. Breach 15 system nodes, stack 16 kernel relics, and pause anytime.",
+  "author": {
+    "name": "aOrz",
+    "url": "https://github.com/aOrz"
+  },
+  "repository": "https://github.com/aOrz/orca-terminal-protocol",
+  "homepage": "https://github.com/aOrz/orca-terminal-protocol",
+  "license": "MIT",
+  "icon": "assets/icon.png",
+  "cover": {
+    "path": "assets/cover.png",
+    "alt": "Terminal Protocol cyber-terminal card-crawling roguelite sidebar game for Orca"
+  },
+  "screenshots": [
+    {
+      "path": "assets/screenshot-gameplay.png",
+      "alt": "Terminal Protocol running in the Orca sidebar with Chinese and English bilingual cyber card-crawling gameplay",
+      "caption": "3 starter protocols, 16 stackable kernel modules, Daily Seed & Endless Dive, bilingual ZH/EN"
+    }
+  ],
+  "engines": {
+    "orca": ">=1.4.274"
+  },
+  "execution": "sandboxed-ui",
+  "pluginApi": 1,
+  "capabilities": [],
+  "contributes": {
+    "panels": [
+      {
+        "id": "terminal-protocol",
+        "title": "Terminal Protocol",
+        "icon": {
+          "path": "M12 2L4 5.5V11.5C4 16.5 7.4 20.6 12 22C16.6 20.6 20 16.5 20 11.5V5.5L12 2Z M8.5 9.5L11 12L8.5 14.5 M12.5 14.5H15.5",
+          "viewBox": "0 0 24 24",
+          "mode": "stroke"
+        },
+        "entry": "panel/index.html",
+        "ui": "html"
+      }
+    ],
+    "commands": [
+      {
+        "id": "terminal-protocol.open",
+        "title": "Terminal Protocol: Open Sidebar",
+        "action": "sidebar.right.toggle"
+      }
+    ]
+  }
+}
